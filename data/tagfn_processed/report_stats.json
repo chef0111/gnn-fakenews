@@ -1,0 +1,2529 @@
+{
+  "embedding_backend": "sbert",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "text_max_tokens": 128,
+  "text_max_chars": 2000,
+  "split_version": "politifact_raw_npy",
+  "time_mapping_found": false,
+  "fields": [
+    "cascade_size",
+    "max_depth",
+    "max_breadth",
+    "propagation_duration_sec",
+    "propagation_speed_nodes_per_hour"
+  ],
+  "rows": [
+    {
+      "graph_id": 0,
+      "cascade_size": 497,
+      "max_depth": 5,
+      "max_breadth": 450,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 1,
+      "cascade_size": 21,
+      "max_depth": 3,
+      "max_breadth": 16,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 2,
+      "cascade_size": 142,
+      "max_depth": 7,
+      "max_breadth": 54,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 3,
+      "cascade_size": 15,
+      "max_depth": 2,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 4,
+      "cascade_size": 30,
+      "max_depth": 5,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 5,
+      "cascade_size": 30,
+      "max_depth": 5,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 6,
+      "cascade_size": 86,
+      "max_depth": 3,
+      "max_breadth": 71,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 7,
+      "cascade_size": 10,
+      "max_depth": 5,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 8,
+      "cascade_size": 49,
+      "max_depth": 2,
+      "max_breadth": 37,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 9,
+      "cascade_size": 433,
+      "max_depth": 5,
+      "max_breadth": 200,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 10,
+      "cascade_size": 152,
+      "max_depth": 5,
+      "max_breadth": 67,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 11,
+      "cascade_size": 423,
+      "max_depth": 5,
+      "max_breadth": 230,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 12,
+      "cascade_size": 37,
+      "max_depth": 3,
+      "max_breadth": 30,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 13,
+      "cascade_size": 109,
+      "max_depth": 5,
+      "max_breadth": 47,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 14,
+      "cascade_size": 312,
+      "max_depth": 5,
+      "max_breadth": 242,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 15,
+      "cascade_size": 90,
+      "max_depth": 5,
+      "max_breadth": 49,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 16,
+      "cascade_size": 20,
+      "max_depth": 2,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 17,
+      "cascade_size": 6,
+      "max_depth": 3,
+      "max_breadth": 3,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 18,
+      "cascade_size": 40,
+      "max_depth": 2,
+      "max_breadth": 38,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 19,
+      "cascade_size": 89,
+      "max_depth": 5,
+      "max_breadth": 43,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 20,
+      "cascade_size": 6,
+      "max_depth": 2,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 21,
+      "cascade_size": 492,
+      "max_depth": 6,
+      "max_breadth": 285,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 22,
+      "cascade_size": 237,
+      "max_depth": 5,
+      "max_breadth": 137,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 23,
+      "cascade_size": 78,
+      "max_depth": 3,
+      "max_breadth": 55,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 24,
+      "cascade_size": 101,
+      "max_depth": 2,
+      "max_breadth": 88,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 25,
+      "cascade_size": 29,
+      "max_depth": 2,
+      "max_breadth": 25,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 26,
+      "cascade_size": 115,
+      "max_depth": 8,
+      "max_breadth": 34,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 27,
+      "cascade_size": 441,
+      "max_depth": 5,
+      "max_breadth": 210,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 28,
+      "cascade_size": 232,
+      "max_depth": 6,
+      "max_breadth": 148,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 29,
+      "cascade_size": 82,
+      "max_depth": 3,
+      "max_breadth": 65,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 30,
+      "cascade_size": 145,
+      "max_depth": 3,
+      "max_breadth": 123,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 31,
+      "cascade_size": 54,
+      "max_depth": 3,
+      "max_breadth": 43,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 32,
+      "cascade_size": 318,
+      "max_depth": 4,
+      "max_breadth": 263,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 33,
+      "cascade_size": 397,
+      "max_depth": 5,
+      "max_breadth": 300,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 34,
+      "cascade_size": 10,
+      "max_depth": 2,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 35,
+      "cascade_size": 17,
+      "max_depth": 3,
+      "max_breadth": 11,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 36,
+      "cascade_size": 42,
+      "max_depth": 3,
+      "max_breadth": 18,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 37,
+      "cascade_size": 41,
+      "max_depth": 2,
+      "max_breadth": 37,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 38,
+      "cascade_size": 186,
+      "max_depth": 3,
+      "max_breadth": 108,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 39,
+      "cascade_size": 38,
+      "max_depth": 7,
+      "max_breadth": 16,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 40,
+      "cascade_size": 208,
+      "max_depth": 5,
+      "max_breadth": 99,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 41,
+      "cascade_size": 72,
+      "max_depth": 3,
+      "max_breadth": 43,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 42,
+      "cascade_size": 160,
+      "max_depth": 4,
+      "max_breadth": 123,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 43,
+      "cascade_size": 4,
+      "max_depth": 2,
+      "max_breadth": 2,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 44,
+      "cascade_size": 25,
+      "max_depth": 2,
+      "max_breadth": 21,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 45,
+      "cascade_size": 52,
+      "max_depth": 3,
+      "max_breadth": 27,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 46,
+      "cascade_size": 269,
+      "max_depth": 4,
+      "max_breadth": 218,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 47,
+      "cascade_size": 262,
+      "max_depth": 5,
+      "max_breadth": 107,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 48,
+      "cascade_size": 12,
+      "max_depth": 2,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 49,
+      "cascade_size": 418,
+      "max_depth": 5,
+      "max_breadth": 226,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 50,
+      "cascade_size": 184,
+      "max_depth": 12,
+      "max_breadth": 91,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 51,
+      "cascade_size": 481,
+      "max_depth": 6,
+      "max_breadth": 198,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 52,
+      "cascade_size": 65,
+      "max_depth": 2,
+      "max_breadth": 61,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 53,
+      "cascade_size": 6,
+      "max_depth": 5,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 54,
+      "cascade_size": 4,
+      "max_depth": 2,
+      "max_breadth": 2,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 55,
+      "cascade_size": 4,
+      "max_depth": 3,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 56,
+      "cascade_size": 6,
+      "max_depth": 2,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 57,
+      "cascade_size": 28,
+      "max_depth": 5,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 58,
+      "cascade_size": 60,
+      "max_depth": 2,
+      "max_breadth": 55,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 59,
+      "cascade_size": 161,
+      "max_depth": 5,
+      "max_breadth": 155,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 60,
+      "cascade_size": 4,
+      "max_depth": 2,
+      "max_breadth": 2,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 61,
+      "cascade_size": 3,
+      "max_depth": 2,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 62,
+      "cascade_size": 20,
+      "max_depth": 3,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 63,
+      "cascade_size": 12,
+      "max_depth": 3,
+      "max_breadth": 6,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 64,
+      "cascade_size": 13,
+      "max_depth": 2,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 65,
+      "cascade_size": 7,
+      "max_depth": 2,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 66,
+      "cascade_size": 7,
+      "max_depth": 4,
+      "max_breadth": 3,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 67,
+      "cascade_size": 270,
+      "max_depth": 5,
+      "max_breadth": 186,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 68,
+      "cascade_size": 17,
+      "max_depth": 3,
+      "max_breadth": 11,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 69,
+      "cascade_size": 312,
+      "max_depth": 7,
+      "max_breadth": 161,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 70,
+      "cascade_size": 123,
+      "max_depth": 3,
+      "max_breadth": 76,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 71,
+      "cascade_size": 45,
+      "max_depth": 3,
+      "max_breadth": 24,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 72,
+      "cascade_size": 22,
+      "max_depth": 3,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 73,
+      "cascade_size": 38,
+      "max_depth": 2,
+      "max_breadth": 29,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 74,
+      "cascade_size": 48,
+      "max_depth": 4,
+      "max_breadth": 22,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 75,
+      "cascade_size": 129,
+      "max_depth": 2,
+      "max_breadth": 121,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 76,
+      "cascade_size": 12,
+      "max_depth": 2,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 77,
+      "cascade_size": 7,
+      "max_depth": 2,
+      "max_breadth": 3,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 78,
+      "cascade_size": 188,
+      "max_depth": 4,
+      "max_breadth": 90,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 79,
+      "cascade_size": 26,
+      "max_depth": 2,
+      "max_breadth": 22,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 80,
+      "cascade_size": 39,
+      "max_depth": 3,
+      "max_breadth": 27,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 81,
+      "cascade_size": 35,
+      "max_depth": 5,
+      "max_breadth": 22,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 82,
+      "cascade_size": 451,
+      "max_depth": 3,
+      "max_breadth": 414,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 83,
+      "cascade_size": 43,
+      "max_depth": 3,
+      "max_breadth": 24,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 84,
+      "cascade_size": 19,
+      "max_depth": 2,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 85,
+      "cascade_size": 54,
+      "max_depth": 5,
+      "max_breadth": 38,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 86,
+      "cascade_size": 40,
+      "max_depth": 3,
+      "max_breadth": 25,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 87,
+      "cascade_size": 6,
+      "max_depth": 2,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 88,
+      "cascade_size": 279,
+      "max_depth": 4,
+      "max_breadth": 208,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 89,
+      "cascade_size": 16,
+      "max_depth": 2,
+      "max_breadth": 14,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 90,
+      "cascade_size": 17,
+      "max_depth": 5,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 91,
+      "cascade_size": 46,
+      "max_depth": 2,
+      "max_breadth": 40,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 92,
+      "cascade_size": 3,
+      "max_depth": 2,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 93,
+      "cascade_size": 130,
+      "max_depth": 3,
+      "max_breadth": 121,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 94,
+      "cascade_size": 58,
+      "max_depth": 3,
+      "max_breadth": 30,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 95,
+      "cascade_size": 14,
+      "max_depth": 2,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 96,
+      "cascade_size": 27,
+      "max_depth": 2,
+      "max_breadth": 14,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 97,
+      "cascade_size": 232,
+      "max_depth": 5,
+      "max_breadth": 126,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 98,
+      "cascade_size": 15,
+      "max_depth": 2,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 99,
+      "cascade_size": 231,
+      "max_depth": 5,
+      "max_breadth": 127,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 100,
+      "cascade_size": 77,
+      "max_depth": 5,
+      "max_breadth": 55,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 101,
+      "cascade_size": 16,
+      "max_depth": 2,
+      "max_breadth": 14,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 102,
+      "cascade_size": 16,
+      "max_depth": 2,
+      "max_breadth": 12,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 103,
+      "cascade_size": 314,
+      "max_depth": 4,
+      "max_breadth": 160,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 104,
+      "cascade_size": 95,
+      "max_depth": 5,
+      "max_breadth": 48,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 105,
+      "cascade_size": 24,
+      "max_depth": 2,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 106,
+      "cascade_size": 279,
+      "max_depth": 5,
+      "max_breadth": 146,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 107,
+      "cascade_size": 170,
+      "max_depth": 7,
+      "max_breadth": 64,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 108,
+      "cascade_size": 333,
+      "max_depth": 3,
+      "max_breadth": 186,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 109,
+      "cascade_size": 8,
+      "max_depth": 2,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 110,
+      "cascade_size": 40,
+      "max_depth": 2,
+      "max_breadth": 38,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 111,
+      "cascade_size": 52,
+      "max_depth": 3,
+      "max_breadth": 26,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 112,
+      "cascade_size": 55,
+      "max_depth": 3,
+      "max_breadth": 45,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 113,
+      "cascade_size": 5,
+      "max_depth": 2,
+      "max_breadth": 3,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 114,
+      "cascade_size": 9,
+      "max_depth": 2,
+      "max_breadth": 7,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 115,
+      "cascade_size": 67,
+      "max_depth": 4,
+      "max_breadth": 36,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 116,
+      "cascade_size": 46,
+      "max_depth": 3,
+      "max_breadth": 40,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 117,
+      "cascade_size": 77,
+      "max_depth": 5,
+      "max_breadth": 36,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 118,
+      "cascade_size": 90,
+      "max_depth": 4,
+      "max_breadth": 66,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 119,
+      "cascade_size": 92,
+      "max_depth": 6,
+      "max_breadth": 30,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 120,
+      "cascade_size": 116,
+      "max_depth": 4,
+      "max_breadth": 42,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 121,
+      "cascade_size": 139,
+      "max_depth": 3,
+      "max_breadth": 75,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 122,
+      "cascade_size": 141,
+      "max_depth": 3,
+      "max_breadth": 108,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 123,
+      "cascade_size": 370,
+      "max_depth": 3,
+      "max_breadth": 321,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 124,
+      "cascade_size": 58,
+      "max_depth": 3,
+      "max_breadth": 43,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 125,
+      "cascade_size": 26,
+      "max_depth": 3,
+      "max_breadth": 17,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 126,
+      "cascade_size": 357,
+      "max_depth": 7,
+      "max_breadth": 151,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 127,
+      "cascade_size": 308,
+      "max_depth": 6,
+      "max_breadth": 142,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 128,
+      "cascade_size": 3,
+      "max_depth": 2,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 129,
+      "cascade_size": 250,
+      "max_depth": 6,
+      "max_breadth": 118,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 130,
+      "cascade_size": 253,
+      "max_depth": 3,
+      "max_breadth": 216,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 131,
+      "cascade_size": 226,
+      "max_depth": 4,
+      "max_breadth": 138,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 132,
+      "cascade_size": 22,
+      "max_depth": 2,
+      "max_breadth": 20,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 133,
+      "cascade_size": 60,
+      "max_depth": 5,
+      "max_breadth": 36,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 134,
+      "cascade_size": 177,
+      "max_depth": 5,
+      "max_breadth": 94,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 135,
+      "cascade_size": 385,
+      "max_depth": 5,
+      "max_breadth": 228,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 136,
+      "cascade_size": 95,
+      "max_depth": 5,
+      "max_breadth": 48,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 137,
+      "cascade_size": 25,
+      "max_depth": 2,
+      "max_breadth": 20,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 138,
+      "cascade_size": 10,
+      "max_depth": 2,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 139,
+      "cascade_size": 79,
+      "max_depth": 3,
+      "max_breadth": 50,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 140,
+      "cascade_size": 96,
+      "max_depth": 4,
+      "max_breadth": 75,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 141,
+      "cascade_size": 460,
+      "max_depth": 5,
+      "max_breadth": 222,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 142,
+      "cascade_size": 12,
+      "max_depth": 2,
+      "max_breadth": 7,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 143,
+      "cascade_size": 56,
+      "max_depth": 3,
+      "max_breadth": 30,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 144,
+      "cascade_size": 185,
+      "max_depth": 2,
+      "max_breadth": 180,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 145,
+      "cascade_size": 58,
+      "max_depth": 2,
+      "max_breadth": 46,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 146,
+      "cascade_size": 19,
+      "max_depth": 3,
+      "max_breadth": 14,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 147,
+      "cascade_size": 40,
+      "max_depth": 2,
+      "max_breadth": 38,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 148,
+      "cascade_size": 303,
+      "max_depth": 4,
+      "max_breadth": 263,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 149,
+      "cascade_size": 11,
+      "max_depth": 2,
+      "max_breadth": 7,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 150,
+      "cascade_size": 85,
+      "max_depth": 5,
+      "max_breadth": 51,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 151,
+      "cascade_size": 29,
+      "max_depth": 3,
+      "max_breadth": 23,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 152,
+      "cascade_size": 75,
+      "max_depth": 4,
+      "max_breadth": 55,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 153,
+      "cascade_size": 58,
+      "max_depth": 6,
+      "max_breadth": 26,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 154,
+      "cascade_size": 4,
+      "max_depth": 2,
+      "max_breadth": 2,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 155,
+      "cascade_size": 271,
+      "max_depth": 7,
+      "max_breadth": 112,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 156,
+      "cascade_size": 124,
+      "max_depth": 5,
+      "max_breadth": 56,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 157,
+      "cascade_size": 109,
+      "max_depth": 5,
+      "max_breadth": 49,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 158,
+      "cascade_size": 116,
+      "max_depth": 5,
+      "max_breadth": 92,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 159,
+      "cascade_size": 45,
+      "max_depth": 2,
+      "max_breadth": 35,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 160,
+      "cascade_size": 195,
+      "max_depth": 5,
+      "max_breadth": 100,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 161,
+      "cascade_size": 348,
+      "max_depth": 6,
+      "max_breadth": 195,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 162,
+      "cascade_size": 199,
+      "max_depth": 5,
+      "max_breadth": 141,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 163,
+      "cascade_size": 104,
+      "max_depth": 4,
+      "max_breadth": 44,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 164,
+      "cascade_size": 122,
+      "max_depth": 5,
+      "max_breadth": 64,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 165,
+      "cascade_size": 23,
+      "max_depth": 2,
+      "max_breadth": 17,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 166,
+      "cascade_size": 198,
+      "max_depth": 4,
+      "max_breadth": 129,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 167,
+      "cascade_size": 290,
+      "max_depth": 5,
+      "max_breadth": 181,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 168,
+      "cascade_size": 47,
+      "max_depth": 3,
+      "max_breadth": 36,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 169,
+      "cascade_size": 371,
+      "max_depth": 7,
+      "max_breadth": 164,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 170,
+      "cascade_size": 95,
+      "max_depth": 6,
+      "max_breadth": 31,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 171,
+      "cascade_size": 71,
+      "max_depth": 3,
+      "max_breadth": 49,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 172,
+      "cascade_size": 3,
+      "max_depth": 2,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 173,
+      "cascade_size": 231,
+      "max_depth": 6,
+      "max_breadth": 74,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 174,
+      "cascade_size": 169,
+      "max_depth": 4,
+      "max_breadth": 134,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 175,
+      "cascade_size": 315,
+      "max_depth": 8,
+      "max_breadth": 114,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 176,
+      "cascade_size": 35,
+      "max_depth": 3,
+      "max_breadth": 26,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 177,
+      "cascade_size": 12,
+      "max_depth": 2,
+      "max_breadth": 10,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 178,
+      "cascade_size": 104,
+      "max_depth": 2,
+      "max_breadth": 99,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 179,
+      "cascade_size": 161,
+      "max_depth": 5,
+      "max_breadth": 102,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 180,
+      "cascade_size": 239,
+      "max_depth": 5,
+      "max_breadth": 114,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 181,
+      "cascade_size": 305,
+      "max_depth": 4,
+      "max_breadth": 247,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 182,
+      "cascade_size": 28,
+      "max_depth": 3,
+      "max_breadth": 18,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 183,
+      "cascade_size": 415,
+      "max_depth": 6,
+      "max_breadth": 202,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 184,
+      "cascade_size": 22,
+      "max_depth": 2,
+      "max_breadth": 19,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 185,
+      "cascade_size": 281,
+      "max_depth": 6,
+      "max_breadth": 144,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 186,
+      "cascade_size": 17,
+      "max_depth": 4,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 187,
+      "cascade_size": 35,
+      "max_depth": 2,
+      "max_breadth": 31,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 188,
+      "cascade_size": 265,
+      "max_depth": 4,
+      "max_breadth": 184,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 189,
+      "cascade_size": 100,
+      "max_depth": 4,
+      "max_breadth": 64,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 190,
+      "cascade_size": 165,
+      "max_depth": 2,
+      "max_breadth": 154,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 191,
+      "cascade_size": 39,
+      "max_depth": 4,
+      "max_breadth": 18,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 192,
+      "cascade_size": 43,
+      "max_depth": 4,
+      "max_breadth": 23,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 193,
+      "cascade_size": 71,
+      "max_depth": 4,
+      "max_breadth": 37,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 194,
+      "cascade_size": 81,
+      "max_depth": 3,
+      "max_breadth": 40,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 195,
+      "cascade_size": 257,
+      "max_depth": 5,
+      "max_breadth": 113,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 196,
+      "cascade_size": 192,
+      "max_depth": 4,
+      "max_breadth": 122,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 197,
+      "cascade_size": 85,
+      "max_depth": 2,
+      "max_breadth": 79,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 198,
+      "cascade_size": 240,
+      "max_depth": 5,
+      "max_breadth": 158,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 199,
+      "cascade_size": 10,
+      "max_depth": 2,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 200,
+      "cascade_size": 344,
+      "max_depth": 5,
+      "max_breadth": 146,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 201,
+      "cascade_size": 221,
+      "max_depth": 5,
+      "max_breadth": 170,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 202,
+      "cascade_size": 62,
+      "max_depth": 3,
+      "max_breadth": 42,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 203,
+      "cascade_size": 464,
+      "max_depth": 5,
+      "max_breadth": 282,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 204,
+      "cascade_size": 99,
+      "max_depth": 2,
+      "max_breadth": 93,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 205,
+      "cascade_size": 28,
+      "max_depth": 2,
+      "max_breadth": 23,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 206,
+      "cascade_size": 248,
+      "max_depth": 3,
+      "max_breadth": 170,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 207,
+      "cascade_size": 130,
+      "max_depth": 5,
+      "max_breadth": 79,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 208,
+      "cascade_size": 29,
+      "max_depth": 4,
+      "max_breadth": 14,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 209,
+      "cascade_size": 193,
+      "max_depth": 5,
+      "max_breadth": 116,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 210,
+      "cascade_size": 22,
+      "max_depth": 2,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 211,
+      "cascade_size": 34,
+      "max_depth": 2,
+      "max_breadth": 32,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 212,
+      "cascade_size": 77,
+      "max_depth": 3,
+      "max_breadth": 65,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 213,
+      "cascade_size": 93,
+      "max_depth": 3,
+      "max_breadth": 76,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 214,
+      "cascade_size": 13,
+      "max_depth": 2,
+      "max_breadth": 6,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 215,
+      "cascade_size": 310,
+      "max_depth": 4,
+      "max_breadth": 268,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 216,
+      "cascade_size": 310,
+      "max_depth": 4,
+      "max_breadth": 181,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 217,
+      "cascade_size": 79,
+      "max_depth": 3,
+      "max_breadth": 48,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 218,
+      "cascade_size": 298,
+      "max_depth": 4,
+      "max_breadth": 237,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 219,
+      "cascade_size": 410,
+      "max_depth": 7,
+      "max_breadth": 196,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 220,
+      "cascade_size": 27,
+      "max_depth": 2,
+      "max_breadth": 21,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 221,
+      "cascade_size": 108,
+      "max_depth": 2,
+      "max_breadth": 61,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 222,
+      "cascade_size": 55,
+      "max_depth": 3,
+      "max_breadth": 42,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 223,
+      "cascade_size": 248,
+      "max_depth": 5,
+      "max_breadth": 124,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 224,
+      "cascade_size": 62,
+      "max_depth": 4,
+      "max_breadth": 46,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 225,
+      "cascade_size": 12,
+      "max_depth": 2,
+      "max_breadth": 8,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 226,
+      "cascade_size": 208,
+      "max_depth": 4,
+      "max_breadth": 129,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 227,
+      "cascade_size": 20,
+      "max_depth": 2,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 228,
+      "cascade_size": 145,
+      "max_depth": 5,
+      "max_breadth": 70,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 229,
+      "cascade_size": 121,
+      "max_depth": 3,
+      "max_breadth": 70,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 230,
+      "cascade_size": 222,
+      "max_depth": 3,
+      "max_breadth": 182,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 231,
+      "cascade_size": 26,
+      "max_depth": 3,
+      "max_breadth": 19,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 232,
+      "cascade_size": 233,
+      "max_depth": 6,
+      "max_breadth": 124,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 233,
+      "cascade_size": 47,
+      "max_depth": 2,
+      "max_breadth": 36,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 234,
+      "cascade_size": 97,
+      "max_depth": 5,
+      "max_breadth": 32,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 235,
+      "cascade_size": 308,
+      "max_depth": 3,
+      "max_breadth": 265,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 236,
+      "cascade_size": 186,
+      "max_depth": 4,
+      "max_breadth": 151,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 237,
+      "cascade_size": 417,
+      "max_depth": 9,
+      "max_breadth": 232,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 238,
+      "cascade_size": 374,
+      "max_depth": 5,
+      "max_breadth": 167,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 239,
+      "cascade_size": 476,
+      "max_depth": 5,
+      "max_breadth": 334,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 240,
+      "cascade_size": 28,
+      "max_depth": 3,
+      "max_breadth": 17,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 241,
+      "cascade_size": 22,
+      "max_depth": 4,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 242,
+      "cascade_size": 42,
+      "max_depth": 3,
+      "max_breadth": 22,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 243,
+      "cascade_size": 22,
+      "max_depth": 3,
+      "max_breadth": 16,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 244,
+      "cascade_size": 299,
+      "max_depth": 5,
+      "max_breadth": 183,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 245,
+      "cascade_size": 65,
+      "max_depth": 3,
+      "max_breadth": 54,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 246,
+      "cascade_size": 40,
+      "max_depth": 2,
+      "max_breadth": 31,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 247,
+      "cascade_size": 76,
+      "max_depth": 3,
+      "max_breadth": 45,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 248,
+      "cascade_size": 12,
+      "max_depth": 2,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 249,
+      "cascade_size": 59,
+      "max_depth": 4,
+      "max_breadth": 34,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 250,
+      "cascade_size": 180,
+      "max_depth": 5,
+      "max_breadth": 102,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 251,
+      "cascade_size": 9,
+      "max_depth": 2,
+      "max_breadth": 7,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 252,
+      "cascade_size": 213,
+      "max_depth": 4,
+      "max_breadth": 117,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 253,
+      "cascade_size": 114,
+      "max_depth": 6,
+      "max_breadth": 55,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 254,
+      "cascade_size": 68,
+      "max_depth": 3,
+      "max_breadth": 44,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 255,
+      "cascade_size": 17,
+      "max_depth": 2,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 256,
+      "cascade_size": 27,
+      "max_depth": 3,
+      "max_breadth": 20,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 257,
+      "cascade_size": 256,
+      "max_depth": 5,
+      "max_breadth": 187,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 258,
+      "cascade_size": 458,
+      "max_depth": 6,
+      "max_breadth": 219,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 259,
+      "cascade_size": 21,
+      "max_depth": 3,
+      "max_breadth": 10,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 260,
+      "cascade_size": 177,
+      "max_depth": 9,
+      "max_breadth": 111,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 261,
+      "cascade_size": 308,
+      "max_depth": 5,
+      "max_breadth": 156,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 262,
+      "cascade_size": 145,
+      "max_depth": 5,
+      "max_breadth": 88,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 263,
+      "cascade_size": 14,
+      "max_depth": 2,
+      "max_breadth": 12,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 264,
+      "cascade_size": 315,
+      "max_depth": 5,
+      "max_breadth": 169,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 265,
+      "cascade_size": 232,
+      "max_depth": 5,
+      "max_breadth": 152,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 266,
+      "cascade_size": 74,
+      "max_depth": 4,
+      "max_breadth": 44,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 267,
+      "cascade_size": 43,
+      "max_depth": 4,
+      "max_breadth": 22,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 268,
+      "cascade_size": 40,
+      "max_depth": 5,
+      "max_breadth": 24,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 269,
+      "cascade_size": 21,
+      "max_depth": 3,
+      "max_breadth": 16,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 270,
+      "cascade_size": 24,
+      "max_depth": 2,
+      "max_breadth": 19,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 271,
+      "cascade_size": 92,
+      "max_depth": 3,
+      "max_breadth": 79,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 272,
+      "cascade_size": 407,
+      "max_depth": 7,
+      "max_breadth": 203,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 273,
+      "cascade_size": 25,
+      "max_depth": 2,
+      "max_breadth": 23,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 274,
+      "cascade_size": 240,
+      "max_depth": 5,
+      "max_breadth": 156,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 275,
+      "cascade_size": 18,
+      "max_depth": 2,
+      "max_breadth": 15,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 276,
+      "cascade_size": 218,
+      "max_depth": 5,
+      "max_breadth": 142,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 277,
+      "cascade_size": 402,
+      "max_depth": 4,
+      "max_breadth": 266,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 278,
+      "cascade_size": 146,
+      "max_depth": 3,
+      "max_breadth": 109,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 279,
+      "cascade_size": 152,
+      "max_depth": 4,
+      "max_breadth": 85,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 280,
+      "cascade_size": 9,
+      "max_depth": 4,
+      "max_breadth": 5,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 281,
+      "cascade_size": 476,
+      "max_depth": 6,
+      "max_breadth": 197,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 282,
+      "cascade_size": 103,
+      "max_depth": 3,
+      "max_breadth": 61,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 283,
+      "cascade_size": 176,
+      "max_depth": 7,
+      "max_breadth": 68,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 284,
+      "cascade_size": 306,
+      "max_depth": 2,
+      "max_breadth": 272,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 285,
+      "cascade_size": 352,
+      "max_depth": 5,
+      "max_breadth": 143,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 286,
+      "cascade_size": 7,
+      "max_depth": 2,
+      "max_breadth": 4,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 287,
+      "cascade_size": 61,
+      "max_depth": 3,
+      "max_breadth": 37,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 288,
+      "cascade_size": 32,
+      "max_depth": 5,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 289,
+      "cascade_size": 170,
+      "max_depth": 6,
+      "max_breadth": 78,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 290,
+      "cascade_size": 433,
+      "max_depth": 5,
+      "max_breadth": 215,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 291,
+      "cascade_size": 79,
+      "max_depth": 3,
+      "max_breadth": 64,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 292,
+      "cascade_size": 135,
+      "max_depth": 5,
+      "max_breadth": 54,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 293,
+      "cascade_size": 4,
+      "max_depth": 2,
+      "max_breadth": 2,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 294,
+      "cascade_size": 223,
+      "max_depth": 5,
+      "max_breadth": 103,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 295,
+      "cascade_size": 23,
+      "max_depth": 3,
+      "max_breadth": 13,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 296,
+      "cascade_size": 308,
+      "max_depth": 5,
+      "max_breadth": 142,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 297,
+      "cascade_size": 106,
+      "max_depth": 4,
+      "max_breadth": 48,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 298,
+      "cascade_size": 95,
+      "max_depth": 4,
+      "max_breadth": 42,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 299,
+      "cascade_size": 3,
+      "max_depth": 2,
+      "max_breadth": 1,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 300,
+      "cascade_size": 33,
+      "max_depth": 5,
+      "max_breadth": 18,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 301,
+      "cascade_size": 33,
+      "max_depth": 5,
+      "max_breadth": 16,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 302,
+      "cascade_size": 260,
+      "max_depth": 5,
+      "max_breadth": 207,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 303,
+      "cascade_size": 7,
+      "max_depth": 2,
+      "max_breadth": 5,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 304,
+      "cascade_size": 54,
+      "max_depth": 4,
+      "max_breadth": 21,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 305,
+      "cascade_size": 7,
+      "max_depth": 2,
+      "max_breadth": 5,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 306,
+      "cascade_size": 9,
+      "max_depth": 2,
+      "max_breadth": 7,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 307,
+      "cascade_size": 487,
+      "max_depth": 3,
+      "max_breadth": 280,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 308,
+      "cascade_size": 13,
+      "max_depth": 2,
+      "max_breadth": 9,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 309,
+      "cascade_size": 34,
+      "max_depth": 3,
+      "max_breadth": 21,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 310,
+      "cascade_size": 285,
+      "max_depth": 6,
+      "max_breadth": 151,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 311,
+      "cascade_size": 134,
+      "max_depth": 3,
+      "max_breadth": 123,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 312,
+      "cascade_size": 121,
+      "max_depth": 3,
+      "max_breadth": 68,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    },
+    {
+      "graph_id": 313,
+      "cascade_size": 204,
+      "max_depth": 5,
+      "max_breadth": 129,
+      "propagation_duration_sec": null,
+      "propagation_speed_nodes_per_hour": null
+    }
+  ]
+}

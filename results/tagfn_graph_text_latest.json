@@ -1,0 +1,23 @@
+{
+  "time": "2026-04-30 15:34:03.763317",
+  "mode": "graph_text",
+  "split_mode": "predefined",
+  "seed": 42,
+  "best_epoch": 8,
+  "train_count": 62,
+  "val_count": 31,
+  "test_count": 221,
+  "preprocess_hash": "7b30370287d5",
+  "embedding_backend": "sbert",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "text_max_tokens": 128,
+  "graph_in_dim": 3,
+  "text_in_dim": 384,
+  "test_loss": 0.689527,
+  "test_acc": 0.556561,
+  "test_f1": 0.498843,
+  "precision": 0.542167,
+  "recall": 0.877242,
+  "auc": 0.598574,
+  "ap": 0.569349
+}

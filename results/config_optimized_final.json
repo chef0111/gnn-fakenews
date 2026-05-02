@@ -1,0 +1,15 @@
+{
+  "raw_path": "data/raw",
+  "epochs": 80,
+  "batch_size": 32,
+  "hidden_dim": 256,
+  "learning_rate": 0.001,
+  "patience": 25,
+  "seed": 42,
+  "augment": true,
+  "prune": false,
+  "device": "cpu",
+  "num_train": 62,
+  "num_val": 31,
+  "num_test": 221
+}

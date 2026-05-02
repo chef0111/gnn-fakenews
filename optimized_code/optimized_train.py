@@ -4,6 +4,7 @@ import random
 import numpy as np
 import torch
 import torch.nn.functional as F
+from torch.optim.lr_scheduler import CosineAnnealingLR, LambdaLR, ChainedScheduler
 from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score, roc_auc_score, confusion_matrix
 from tqdm import tqdm
 
@@ -17,9 +18,63 @@ def set_seed(seed):
         torch.cuda.manual_seed_all(seed)
 
 
-def train_epoch(model, train_loader, criterion, optimizer, device, scaler=None, gradient_accumulation_steps=1):
+def create_warmup_scheduler(optimizer, warmup_steps, total_steps):
     """
-    Train for one epoch.
+    Create a learning rate scheduler with linear warmup followed by cosine annealing.
+    
+    Args:
+        optimizer: PyTorch optimizer
+        warmup_steps: Number of steps to warm up learning rate
+        total_steps: Total number of training steps
+    
+    Returns:
+        scheduler: ChainedScheduler with warmup + cosine annealing
+    """
+    # Warmup phase: linearly increase LR from 0 to initial_lr
+    def warmup_lambda(current_step):
+        if current_step < warmup_steps:
+            return float(current_step) / float(max(1, warmup_steps))
+        return 1.0
+    
+    warmup_scheduler = LambdaLR(optimizer, warmup_lambda)
+    
+    # Cosine annealing phase: decrease LR following cosine curve
+    cosine_scheduler = CosineAnnealingLR(
+        optimizer,
+        T_max=total_steps - warmup_steps,
+        eta_min=0.0,
+    )
+    
+    # Chain schedulers: warmup then cosine
+    scheduler = ChainedScheduler([warmup_scheduler, cosine_scheduler])
+    
+    return scheduler
+
+
+def create_cosine_scheduler_with_warmup(optimizer, warmup_epochs, total_epochs, steps_per_epoch):
+    """
+    Create CosineAnnealingLR scheduler with linear warmup.
+    
+    Args:
+        optimizer: PyTorch optimizer
+        warmup_epochs: Number of epochs for warmup phase
+        total_epochs: Total number of training epochs
+        steps_per_epoch: Number of batches per epoch
+    
+    Returns:
+        scheduler: ChainedScheduler stepping per batch
+    """
+    warmup_steps = warmup_epochs * steps_per_epoch
+    total_steps = total_epochs * steps_per_epoch
+    
+    scheduler = create_warmup_scheduler(optimizer, warmup_steps, total_steps)
+    
+    return scheduler
+
+
+def train_epoch(model, train_loader, criterion, optimizer, device, scaler=None, scheduler=None, gradient_accumulation_steps=1):
+    """
+    Train for one epoch with optional learning rate scheduling.
     
     Args:
         model: Neural network model
@@ -28,6 +83,7 @@ def train_epoch(model, train_loader, criterion, optimizer, device, scaler=None, 
         optimizer: Optimizer
         device: Device (cuda/cpu)
         scaler: GradScaler for mixed precision (optional)
+        scheduler: Learning rate scheduler (optional, step per batch)
         gradient_accumulation_steps: Steps to accumulate gradients (for batch size simulation)
     
     Returns:
@@ -36,13 +92,15 @@ def train_epoch(model, train_loader, criterion, optimizer, device, scaler=None, 
     model.train()
     total_loss = 0.0
     
+    # Determine if we can use mixed precision (CUDA only)
+    device_type = 'cuda' if device.type == 'cuda' else 'cpu'
+    
     for i, batch in enumerate(tqdm(train_loader, desc='Training')):
         batch = batch.to(device)
         
-        # Forward pass
-        if scaler is not None:
-            # Mixed precision
-            with torch.cuda.amp.autocast():
+        # Forward pass with mixed precision if available
+        if scaler is not None and device_type == 'cuda':
+            with torch.amp.autocast(device_type=device_type):
                 out = model(batch)
                 loss = criterion(out, batch.y)
         else:
@@ -58,13 +116,17 @@ def train_epoch(model, train_loader, criterion, optimizer, device, scaler=None, 
             torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)
             
             # Optimizer step
-            if scaler is not None:
+            if scaler is not None and device_type == 'cuda':
                 scaler.step(optimizer)
                 scaler.update()
             else:
                 optimizer.step()
             
             optimizer.zero_grad()
+            
+            # Step scheduler if provided
+            if scheduler is not None:
+                scheduler.step()
         
         total_loss += loss.item()
     
@@ -125,9 +187,9 @@ def evaluate(model, eval_loader, criterion, device):
 
 
 def train_full_pipeline(model, train_loader, val_loader, test_loader, criterion, 
-                       optimizer, device, epochs=80, patience=20, use_mixed_precision=True):
+                       optimizer, device, epochs=80, patience=20, use_mixed_precision=True, scheduler=None):
     """
-    Complete training pipeline with early stopping and best model selection.
+    Complete training pipeline with early stopping, best model selection, and learning rate scheduling.
     
     Args:
         model: Neural network model
@@ -139,25 +201,31 @@ def train_full_pipeline(model, train_loader, val_loader, test_loader, criterion,
         device: Device (cuda/cpu)
         epochs: Maximum epochs to train
         patience: Early stopping patience (# of epochs without improvement)
-        use_mixed_precision: Use torch.cuda.amp for mixed precision
+        use_mixed_precision: Use torch.amp for mixed precision (CUDA only)
+        scheduler: Learning rate scheduler (optional, steps per batch)
     
     Returns:
         (best_model, test_metrics)
     """
-    scaler = torch.cuda.amp.GradScaler() if use_mixed_precision else None
+    # Create GradScaler only for CUDA
+    if use_mixed_precision and device.type == 'cuda':
+        scaler = torch.amp.GradScaler(device='cuda')
+    else:
+        scaler = None
+    
     best_val_f1 = -1
     best_model_state = None
     patience_count = 0
     
     print(f"\nTraining for up to {epochs} epochs (patience: {patience})...")
     print(f"Device: {device}")
-    print(f"Mixed precision: {use_mixed_precision}")
+    print(f"Mixed precision: {use_mixed_precision and device.type == 'cuda'}")
     print(f"Total parameters: {sum(p.numel() for p in model.parameters() if p.requires_grad):,}")
     print("-" * 80)
     
     for epoch in range(1, epochs + 1):
         # Train
-        train_loss = train_epoch(model, train_loader, criterion, optimizer, device, scaler)
+        train_loss = train_epoch(model, train_loader, criterion, optimizer, device, scaler, scheduler)
         
         # Validate
         val_metrics = evaluate(model, val_loader, criterion, device)

@@ -7,7 +7,8 @@ import numpy as np
 import pandas as pd
 import scipy.sparse as sp
 import torch
-from torch_geometric.data import Data, DataLoader
+from torch_geometric.data import Data
+from torch_geometric.loader import DataLoader
 from tqdm import tqdm
 
 # Add project root to path
@@ -22,6 +23,7 @@ from optimized_code.optimized_train import (
     train_full_pipeline,
     build_optimizer,
     set_seed,
+    create_cosine_scheduler_with_warmup,
 )
 
 
@@ -364,6 +366,18 @@ def main():
     print(f"  Loss: FocalLoss (α=0.25, γ=2.0)")
     print(f"  Optimizer: AdamW (lr={args.lr}, weight_decay=1e-4)")
     
+    # Setup learning rate scheduler with warmup
+    warmup_epochs = max(1, int(args.epochs * 0.1))
+    steps_per_epoch = len(train_loader)
+    scheduler = create_cosine_scheduler_with_warmup(
+        optimizer,
+        warmup_epochs=warmup_epochs,
+        total_epochs=args.epochs,
+        steps_per_epoch=steps_per_epoch,
+    )
+    print(f"  Scheduler: Cosine Annealing with Linear Warmup")
+    print(f"    - Warmup: {warmup_epochs} epochs")
+    
     # Train
     model, test_metrics = train_full_pipeline(
         model=model,
@@ -376,6 +390,7 @@ def main():
         epochs=args.epochs,
         patience=args.patience,
         use_mixed_precision=True,
+        scheduler=scheduler,
     )
     
     # Save results

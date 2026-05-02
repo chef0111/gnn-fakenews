@@ -1,15 +1,70 @@
 
+# IDE and Editor
 *.xml
 *.iml
-.idea/dictionaries
-data/gossipcop/raw/A.txt
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv
+venv/
+ENV/
+env/
+
+# PyTorch and ML models
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+
+# Data files
 *.npy
 *.npz
-*.pt
-data/politifact/raw/A.txt
+*.parquet
+*.csv
+*.json
 *.zip
+data/gossipcop/raw/A.txt
+data/politifact/raw/A.txt
 data/data/gossipcop/raw/A.txt
 data/data/politifact/raw/A.txt
 data/data/README.md
-.venv
-*.parquet
+data/raw/*.txt
+data/raw/*.parquet
+
+# IDE specific
+.idea/dictionaries
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
